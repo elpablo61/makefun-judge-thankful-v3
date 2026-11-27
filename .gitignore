@@ -1,0 +1,4 @@
+node_modules/
+.makefun/tmp/
+output/
+entry.txt
